@@ -226098,3 +226098,1737 @@ classpath:resources/features/put.feature:31
 
 
 22:35:01.946 [main] INFO  com.intuit.karate.Suite - <<pass>> feature 5 of 5 (0 remaining) classpath:resources/features/put.feature
+01:45:26.489 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+01:45:26.530 [main] DEBUG com.intuit.karate.Suite - waiting for 5 features to complete
+01:45:31.768 [main] DEBUG com.intuit.karate - request:
+1 > DELETE https://serverest.dev/usuarios/81AzvpABOup5yFAR
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+
+
+01:45:33.189 [main] DEBUG com.intuit.karate - response time in milliseconds: 1409
+1 < 200
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: 7c7112f739e53e0f924f5f114b1aa33a;o=1
+1 < date: Fri, 27 Feb 2026 06:45:33 GMT
+1 < server: Google Frontend
+1 < Content-Length: 46
+{
+  "message": "Nenhum registro excluído"
+}
+
+
+01:45:33.425 [main] DEBUG com.intuit.karate - request:
+1 > DELETE https://serverest.dev/usuarios/0uxuPY0cbmQhpEz1
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+
+
+01:45:33.977 [main] DEBUG com.intuit.karate - response time in milliseconds: 550
+1 < 400
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: 51c078b974d756948a817579d5f8421a
+1 < date: Fri, 27 Feb 2026 06:45:33 GMT
+1 < server: Google Frontend
+1 < Content-Length: 117
+{
+  "message": "Não é permitido excluir usuário com carrinho cadastrado",
+  "idCarrinho": "qbMqntef4iTOwWfg"
+}
+
+
+01:45:36.586 [main] INFO  com.intuit.karate.Suite - <<pass>> feature 1 of 5 (4 remaining) classpath:resources/features/delete.feature
+01:45:36.625 [main] DEBUG com.intuit.karate - request:
+1 > GET https://serverest.dev/usuarios
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+
+
+01:45:37.174 [main] DEBUG com.intuit.karate - response time in milliseconds: 547
+1 < 200
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: e6d366f5eed2f08b5a980401322837e5
+1 < date: Fri, 27 Feb 2026 06:45:37 GMT
+1 < server: Google Frontend
+1 < Content-Length: 1344
+{
+  "quantidade": 6,
+  "usuarios": [
+    {
+      "nome": "Fulano da Silva",
+      "email": "fulano@qa.com",
+      "password": "teste",
+      "administrador": "true",
+      "_id": "0uxuPY0cbmQhpEz1"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173055028@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "79bMmOpNOKYVoTIk"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user84157@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "Cs7uC85HC0cZ9ZGe"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user20267@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "OhxgsjBZTHXJsf5T"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173058249@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "QcU73vRpedf1XbMi"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user58990@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "apAnERsK8AchjOG3"
+    }
+  ]
+}
+
+
+01:45:37.195 [main] INFO  com.intuit.karate - [print] {
+  "quantidade": 6,
+  "usuarios": [
+    {
+      "nome": "Fulano da Silva",
+      "email": "fulano@qa.com",
+      "password": "teste",
+      "administrador": "true",
+      "_id": "0uxuPY0cbmQhpEz1"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173055028@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "79bMmOpNOKYVoTIk"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user84157@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "Cs7uC85HC0cZ9ZGe"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user20267@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "OhxgsjBZTHXJsf5T"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173058249@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "QcU73vRpedf1XbMi"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user58990@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "apAnERsK8AchjOG3"
+    }
+  ]
+}
+ 
+01:45:37.491 [main] INFO  com.intuit.karate.Suite - <<pass>> feature 2 of 5 (3 remaining) classpath:resources/features/get.feature
+01:45:37.525 [main] DEBUG com.intuit.karate - request:
+1 > GET https://serverest.dev/usuarios/0uxuPY0cbmQhpEz1
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+
+
+01:45:38.812 [main] DEBUG com.intuit.karate - response time in milliseconds: 1284
+1 < 200
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: 406eb148f5a331dc7596aa1dac7666e9
+1 < date: Fri, 27 Feb 2026 06:45:38 GMT
+1 < server: Google Frontend
+1 < Content-Length: 148
+{
+  "nome": "Fulano da Silva",
+  "email": "fulano@qa.com",
+  "password": "teste",
+  "administrador": "true",
+  "_id": "0uxuPY0cbmQhpEz1"
+}
+
+
+01:45:38.860 [main] DEBUG com.intuit.karate - request:
+1 > GET https://serverest.dev/usuarios/0111PY0cbmQhpEz1
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+
+
+01:45:40.272 [main] DEBUG com.intuit.karate - response time in milliseconds: 1410
+1 < 400
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: c9c4bcd0c91c95df3d48593a73e6e6c9
+1 < date: Fri, 27 Feb 2026 06:45:40 GMT
+1 < server: Google Frontend
+1 < Content-Length: 45
+{
+  "message": "Usuário não encontrado"
+}
+
+
+01:45:40.306 [main] INFO  com.intuit.karate - [print] Only numbers 
+01:45:40.312 [main] DEBUG com.intuit.karate - request:
+1 > GET https://serverest.dev/usuarios/3333
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+
+
+01:45:40.837 [main] DEBUG com.intuit.karate - response time in milliseconds: 524
+1 < 400
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: d33afcc2099de1988df3e8f6682a1f1c
+1 < date: Fri, 27 Feb 2026 06:45:40 GMT
+1 < server: Google Frontend
+1 < Content-Length: 67
+{
+  "id": "id deve ter exatamente 16 caracteres alfanuméricos"
+}
+
+
+01:45:40.859 [main] INFO  com.intuit.karate - [print] Only letters 
+01:45:40.865 [main] DEBUG com.intuit.karate - request:
+1 > GET https://serverest.dev/usuarios/AAA
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+
+
+01:45:42.273 [main] DEBUG com.intuit.karate - response time in milliseconds: 1406
+1 < 400
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: cdd30168e7d57be0ead09117f25379cb
+1 < date: Fri, 27 Feb 2026 06:45:42 GMT
+1 < server: Google Frontend
+1 < Content-Length: 67
+{
+  "id": "id deve ter exatamente 16 caracteres alfanuméricos"
+}
+
+
+01:45:42.287 [main] INFO  com.intuit.karate - [print] 17 characters 
+01:45:42.291 [main] DEBUG com.intuit.karate - request:
+1 > GET https://serverest.dev/usuarios/123456789ABCDEFRR
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+
+
+01:45:43.726 [main] DEBUG com.intuit.karate - response time in milliseconds: 1433
+1 < 400
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: 0438795be1d0f5302a9bda1b525e4c59;o=1
+1 < date: Fri, 27 Feb 2026 06:45:43 GMT
+1 < server: Google Frontend
+1 < Content-Length: 67
+{
+  "id": "id deve ter exatamente 16 caracteres alfanuméricos"
+}
+
+
+01:45:43.742 [main] INFO  com.intuit.karate - [print] 18 characters 
+01:45:43.745 [main] DEBUG com.intuit.karate - request:
+1 > GET https://serverest.dev/usuarios/123456789ABCDEFRR%25
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+
+
+01:45:44.311 [main] DEBUG com.intuit.karate - response time in milliseconds: 563
+1 < 400
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: f477b38185f91d8fd9a44a051e518613
+1 < date: Fri, 27 Feb 2026 06:45:44 GMT
+1 < server: Google Frontend
+1 < Content-Length: 67
+{
+  "id": "id deve ter exatamente 16 caracteres alfanuméricos"
+}
+
+
+01:45:45.006 [main] INFO  com.intuit.karate.Suite - <<pass>> feature 3 of 5 (2 remaining) classpath:resources/features/getId.feature
+01:45:45.278 [main] DEBUG com.intuit.karate - request:
+1 > POST https://serverest.dev/usuarios
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 94
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+{
+  "nome": "Tiago Dias",
+  "email": "test_d4db810d@qa.com",
+  "password": "cbdea",
+  "administrador": "true"
+}
+
+
+01:45:46.683 [main] DEBUG com.intuit.karate - response time in milliseconds: 1405
+1 < 201
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: fbac3bc44dd6c488d45ca359b1f85952
+1 < date: Fri, 27 Feb 2026 06:45:46 GMT
+1 < server: Google Frontend
+1 < Content-Length: 82
+{
+  "message": "Cadastro realizado com sucesso",
+  "_id": "hwDqo4j3LjqY4SxB"
+}
+
+
+01:45:46.695 [main] INFO  c.intuit.karate.core.FeatureRuntime - classpath:resources/features/get.feature - call by tag at line 10: 200
+01:45:46.709 [main] DEBUG com.intuit.karate - request:
+1 > GET https://serverest.dev/usuarios
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+
+
+01:45:47.245 [main] DEBUG com.intuit.karate - response time in milliseconds: 533
+1 < 200
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: e09ff7660dd56e4e99b38f5b121761e2
+1 < date: Fri, 27 Feb 2026 06:45:47 GMT
+1 < server: Google Frontend
+1 < Content-Length: 1552
+{
+  "quantidade": 7,
+  "usuarios": [
+    {
+      "nome": "Fulano da Silva",
+      "email": "fulano@qa.com",
+      "password": "teste",
+      "administrador": "true",
+      "_id": "0uxuPY0cbmQhpEz1"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173055028@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "79bMmOpNOKYVoTIk"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user84157@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "Cs7uC85HC0cZ9ZGe"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user20267@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "OhxgsjBZTHXJsf5T"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173058249@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "QcU73vRpedf1XbMi"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user58990@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "apAnERsK8AchjOG3"
+    },
+    {
+      "nome": "Tiago Dias",
+      "email": "test_d4db810d@qa.com",
+      "password": "cbdea",
+      "administrador": "true",
+      "_id": "hwDqo4j3LjqY4SxB"
+    }
+  ]
+}
+
+
+01:45:47.247 [main] INFO  com.intuit.karate - [print] {
+  "quantidade": 7,
+  "usuarios": [
+    {
+      "nome": "Fulano da Silva",
+      "email": "fulano@qa.com",
+      "password": "teste",
+      "administrador": "true",
+      "_id": "0uxuPY0cbmQhpEz1"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173055028@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "79bMmOpNOKYVoTIk"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user84157@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "Cs7uC85HC0cZ9ZGe"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user20267@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "OhxgsjBZTHXJsf5T"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173058249@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "QcU73vRpedf1XbMi"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user58990@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "apAnERsK8AchjOG3"
+    },
+    {
+      "nome": "Tiago Dias",
+      "email": "test_d4db810d@qa.com",
+      "password": "cbdea",
+      "administrador": "true",
+      "_id": "hwDqo4j3LjqY4SxB"
+    }
+  ]
+}
+ 
+01:45:47.250 [main] DEBUG com.intuit.karate - request:
+1 > POST https://serverest.dev/usuarios
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 92
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+{
+  "nome": "Fulano da Silva",
+  "email": "fulano@qa.com",
+  "password": "teste",
+  "administrador": "true"
+}
+
+
+01:45:47.781 [main] DEBUG com.intuit.karate - response time in milliseconds: 530
+1 < 400
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: 51bdd2d21c86ee8b6a7b12edbd36d4cc
+1 < date: Fri, 27 Feb 2026 06:45:47 GMT
+1 < server: Google Frontend
+1 < Content-Length: 53
+{
+  "message": "Este email já está sendo usado"
+}
+
+
+01:45:47.824 [main] INFO  com.intuit.karate - [print] Empty Nome 
+01:45:47.832 [main] DEBUG com.intuit.karate - request:
+1 > POST https://serverest.dev/usuarios
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 85
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+{
+  "nome": "",
+  "email": "test4535000@qa.com.br",
+  "password": "teste",
+  "administrador": "true"
+}
+
+
+01:45:49.265 [main] DEBUG com.intuit.karate - response time in milliseconds: 1430
+1 < 400
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: 6efb1c9c0c60917776d5e03461e834f9
+1 < date: Fri, 27 Feb 2026 06:45:49 GMT
+1 < server: Google Frontend
+1 < Content-Length: 48
+{
+  "nome": "nome não pode ficar em branco"
+}
+
+
+01:45:49.296 [main] INFO  com.intuit.karate - [print] Empty Email 
+01:45:49.306 [main] DEBUG com.intuit.karate - request:
+1 > POST https://serverest.dev/usuarios
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 79
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+{
+  "nome": "Fulano da Silva",
+  "email": "",
+  "password": "teste",
+  "administrador": "true"
+}
+
+
+01:45:49.859 [main] DEBUG com.intuit.karate - response time in milliseconds: 551
+1 < 400
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: bfc91dd1955abafbc5d651ebe9d543ea
+1 < date: Fri, 27 Feb 2026 06:45:49 GMT
+1 < server: Google Frontend
+1 < Content-Length: 50
+{
+  "email": "email não pode ficar em branco"
+}
+
+
+01:45:49.880 [main] INFO  com.intuit.karate - [print] Empty Password 
+01:45:49.885 [main] DEBUG com.intuit.karate - request:
+1 > POST https://serverest.dev/usuarios
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 95
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+{
+  "nome": "Fulano da Silva",
+  "email": "test4535000@qa.com.br",
+  "password": "",
+  "administrador": "true"
+}
+
+
+01:45:50.434 [main] DEBUG com.intuit.karate - response time in milliseconds: 547
+1 < 400
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: 44eeb64e2ec0dd9d35cdb7fdbaf92312
+1 < date: Fri, 27 Feb 2026 06:45:50 GMT
+1 < server: Google Frontend
+1 < Content-Length: 56
+{
+  "password": "password não pode ficar em branco"
+}
+
+
+01:45:50.456 [main] INFO  com.intuit.karate - [print] Empty Admin 
+01:45:50.459 [main] DEBUG com.intuit.karate - request:
+1 > POST https://serverest.dev/usuarios
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 96
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+{
+  "nome": "Fulano da Silva",
+  "email": "test4535000@qa.com.br",
+  "password": "teste",
+  "administrador": ""
+}
+
+
+01:45:51.875 [main] DEBUG com.intuit.karate - response time in milliseconds: 1415
+1 < 400
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: 82e280b9e8aed3d41cfc497005a2399e
+1 < date: Fri, 27 Feb 2026 06:45:51 GMT
+1 < server: Google Frontend
+1 < Content-Length: 67
+{
+  "administrador": "administrador deve ser 'true' ou 'false'"
+}
+
+
+01:45:51.905 [main] INFO  com.intuit.karate - [print] Empty Nome 
+01:45:51.916 [main] DEBUG com.intuit.karate - request:
+1 > POST https://serverest.dev/usuarios
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 75
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+{
+  "email": "test4535000@qa.com.br",
+  "password": "teste",
+  "administrador": "true"
+}
+
+
+01:45:53.302 [main] DEBUG com.intuit.karate - response time in milliseconds: 1385
+1 < 400
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: 6d2c57fdec4c2904bdb8ada0a6f113fe
+1 < date: Fri, 27 Feb 2026 06:45:53 GMT
+1 < server: Google Frontend
+1 < Content-Length: 38
+{
+  "nome": "nome é obrigatório"
+}
+
+
+01:45:53.316 [main] INFO  com.intuit.karate - [print] Empty Email 
+01:45:53.321 [main] DEBUG com.intuit.karate - request:
+1 > POST https://serverest.dev/usuarios
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 68
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+{
+  "nome": "Fulano da Silva",
+  "password": "teste",
+  "administrador": "true"
+}
+
+
+01:45:53.859 [main] DEBUG com.intuit.karate - response time in milliseconds: 537
+1 < 400
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: 5f4753c5e66b3f18d18cb9215bec51dd;o=1
+1 < date: Fri, 27 Feb 2026 06:45:53 GMT
+1 < server: Google Frontend
+1 < Content-Length: 40
+{
+  "email": "email é obrigatório"
+}
+
+
+01:45:53.876 [main] INFO  com.intuit.karate - [print] Empty Password 
+01:45:53.880 [main] DEBUG com.intuit.karate - request:
+1 > POST https://serverest.dev/usuarios
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 81
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+{
+  "nome": "Fulano da Silva",
+  "email": "test4535000@qa.com.br",
+  "administrador": "true"
+}
+
+
+01:45:55.287 [main] DEBUG com.intuit.karate - response time in milliseconds: 1405
+1 < 400
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: ccafb8bf4e6eff0cb0f17411af3cbb59
+1 < date: Fri, 27 Feb 2026 06:45:55 GMT
+1 < server: Google Frontend
+1 < Content-Length: 46
+{
+  "password": "password é obrigatório"
+}
+
+
+01:45:55.310 [main] INFO  com.intuit.karate - [print] Empty Admin 
+01:45:55.314 [main] DEBUG com.intuit.karate - request:
+1 > POST https://serverest.dev/usuarios
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 77
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+{
+  "nome": "Fulano da Silva",
+  "email": "test4535000@qa.com.br",
+  "password": "teste"
+}
+
+
+01:45:55.862 [main] DEBUG com.intuit.karate - response time in milliseconds: 545
+1 < 400
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: 6a06a2aa341a0407654ca7a2cb4793a8
+1 < date: Fri, 27 Feb 2026 06:45:55 GMT
+1 < server: Google Frontend
+1 < Content-Length: 56
+{
+  "administrador": "administrador é obrigatório"
+}
+
+
+01:45:57.355 [main] INFO  com.intuit.karate.Suite - <<pass>> feature 4 of 5 (1 remaining) classpath:resources/features/post.feature
+01:45:57.406 [main] INFO  com.intuit.karate - [print] Put Nome 
+01:45:57.430 [main] DEBUG com.intuit.karate - request:
+1 > GET https://serverest.dev/usuarios
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+
+
+01:45:58.761 [main] DEBUG com.intuit.karate - response time in milliseconds: 1328
+1 < 200
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: ab4b5a1b48bc0feb8a750fc37a8311b4
+1 < date: Fri, 27 Feb 2026 06:45:58 GMT
+1 < server: Google Frontend
+1 < Content-Length: 1552
+{
+  "quantidade": 7,
+  "usuarios": [
+    {
+      "nome": "Fulano da Silva",
+      "email": "fulano@qa.com",
+      "password": "teste",
+      "administrador": "true",
+      "_id": "0uxuPY0cbmQhpEz1"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173055028@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "79bMmOpNOKYVoTIk"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user84157@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "Cs7uC85HC0cZ9ZGe"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user20267@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "OhxgsjBZTHXJsf5T"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173058249@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "QcU73vRpedf1XbMi"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user58990@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "apAnERsK8AchjOG3"
+    },
+    {
+      "nome": "Tiago Dias",
+      "email": "test_d4db810d@qa.com",
+      "password": "cbdea",
+      "administrador": "true",
+      "_id": "hwDqo4j3LjqY4SxB"
+    }
+  ]
+}
+
+
+01:45:58.770 [main] INFO  com.intuit.karate - [print] {
+  "quantidade": 7,
+  "usuarios": [
+    {
+      "nome": "Fulano da Silva",
+      "email": "fulano@qa.com",
+      "password": "teste",
+      "administrador": "true",
+      "_id": "0uxuPY0cbmQhpEz1"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173055028@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "79bMmOpNOKYVoTIk"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user84157@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "Cs7uC85HC0cZ9ZGe"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user20267@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "OhxgsjBZTHXJsf5T"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173058249@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "QcU73vRpedf1XbMi"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user58990@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "apAnERsK8AchjOG3"
+    },
+    {
+      "nome": "Tiago Dias",
+      "email": "test_d4db810d@qa.com",
+      "password": "cbdea",
+      "administrador": "true",
+      "_id": "hwDqo4j3LjqY4SxB"
+    }
+  ]
+}
+ 
+01:45:58.790 [main] DEBUG com.intuit.karate - request:
+1 > PUT https://serverest.dev/usuarios/0uxuPY0cbmQhpEz1
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 91
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+{
+  "nome": "Carlos Ribeiro",
+  "email": "fulano@qa.com",
+  "password": "teste",
+  "administrador": "true"
+}
+
+
+01:45:59.350 [main] DEBUG com.intuit.karate - response time in milliseconds: 560
+1 < 200
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: 935217ba67a7ec1376fd22149d7590e5
+1 < date: Fri, 27 Feb 2026 06:45:59 GMT
+1 < server: Google Frontend
+1 < Content-Length: 50
+{
+  "message": "Registro alterado com sucesso"
+}
+
+
+01:45:59.370 [main] INFO  com.intuit.karate - [print] Put Email 
+01:45:59.389 [main] DEBUG com.intuit.karate - request:
+1 > GET https://serverest.dev/usuarios
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+
+
+01:46:00.790 [main] DEBUG com.intuit.karate - response time in milliseconds: 1399
+1 < 200
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: d0715a91c9c7a9f0c87cf5d643e945f3
+1 < date: Fri, 27 Feb 2026 06:46:00 GMT
+1 < server: Google Frontend
+1 < Content-Length: 1551
+{
+  "quantidade": 7,
+  "usuarios": [
+    {
+      "nome": "Carlos Ribeiro",
+      "email": "fulano@qa.com",
+      "password": "teste",
+      "administrador": "true",
+      "_id": "0uxuPY0cbmQhpEz1"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173055028@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "79bMmOpNOKYVoTIk"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user84157@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "Cs7uC85HC0cZ9ZGe"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user20267@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "OhxgsjBZTHXJsf5T"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173058249@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "QcU73vRpedf1XbMi"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user58990@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "apAnERsK8AchjOG3"
+    },
+    {
+      "nome": "Tiago Dias",
+      "email": "test_d4db810d@qa.com",
+      "password": "cbdea",
+      "administrador": "true",
+      "_id": "hwDqo4j3LjqY4SxB"
+    }
+  ]
+}
+
+
+01:46:00.793 [main] INFO  com.intuit.karate - [print] {
+  "quantidade": 7,
+  "usuarios": [
+    {
+      "nome": "Carlos Ribeiro",
+      "email": "fulano@qa.com",
+      "password": "teste",
+      "administrador": "true",
+      "_id": "0uxuPY0cbmQhpEz1"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173055028@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "79bMmOpNOKYVoTIk"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user84157@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "Cs7uC85HC0cZ9ZGe"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user20267@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "OhxgsjBZTHXJsf5T"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173058249@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "QcU73vRpedf1XbMi"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user58990@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "apAnERsK8AchjOG3"
+    },
+    {
+      "nome": "Tiago Dias",
+      "email": "test_d4db810d@qa.com",
+      "password": "cbdea",
+      "administrador": "true",
+      "_id": "hwDqo4j3LjqY4SxB"
+    }
+  ]
+}
+ 
+01:46:00.804 [main] DEBUG com.intuit.karate - request:
+1 > PUT https://serverest.dev/usuarios/0uxuPY0cbmQhpEz1
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 98
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+{
+  "nome": "Carlos Ribeiro",
+  "email": "test_1ce9f9be@qa.com",
+  "password": "teste",
+  "administrador": "true"
+}
+
+
+01:46:02.330 [main] DEBUG com.intuit.karate - response time in milliseconds: 1525
+1 < 200
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: 9978a568ed0210914959dd890224cfc7
+1 < date: Fri, 27 Feb 2026 06:46:02 GMT
+1 < server: Google Frontend
+1 < Content-Length: 50
+{
+  "message": "Registro alterado com sucesso"
+}
+
+
+01:46:02.346 [main] INFO  com.intuit.karate - [print] Put Password 
+01:46:02.364 [main] DEBUG com.intuit.karate - request:
+1 > GET https://serverest.dev/usuarios
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+
+
+01:46:02.952 [main] DEBUG com.intuit.karate - response time in milliseconds: 587
+1 < 200
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: a82fd6ce0de93269117d86080ce9d4fb
+1 < date: Fri, 27 Feb 2026 06:46:02 GMT
+1 < server: Google Frontend
+1 < Content-Length: 1558
+{
+  "quantidade": 7,
+  "usuarios": [
+    {
+      "nome": "Carlos Ribeiro",
+      "email": "test_1ce9f9be@qa.com",
+      "password": "teste",
+      "administrador": "true",
+      "_id": "0uxuPY0cbmQhpEz1"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173055028@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "79bMmOpNOKYVoTIk"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user84157@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "Cs7uC85HC0cZ9ZGe"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user20267@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "OhxgsjBZTHXJsf5T"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173058249@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "QcU73vRpedf1XbMi"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user58990@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "apAnERsK8AchjOG3"
+    },
+    {
+      "nome": "Tiago Dias",
+      "email": "test_d4db810d@qa.com",
+      "password": "cbdea",
+      "administrador": "true",
+      "_id": "hwDqo4j3LjqY4SxB"
+    }
+  ]
+}
+
+
+01:46:02.957 [main] INFO  com.intuit.karate - [print] {
+  "quantidade": 7,
+  "usuarios": [
+    {
+      "nome": "Carlos Ribeiro",
+      "email": "test_1ce9f9be@qa.com",
+      "password": "teste",
+      "administrador": "true",
+      "_id": "0uxuPY0cbmQhpEz1"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173055028@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "79bMmOpNOKYVoTIk"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user84157@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "Cs7uC85HC0cZ9ZGe"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user20267@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "OhxgsjBZTHXJsf5T"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173058249@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "QcU73vRpedf1XbMi"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user58990@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "apAnERsK8AchjOG3"
+    },
+    {
+      "nome": "Tiago Dias",
+      "email": "test_d4db810d@qa.com",
+      "password": "cbdea",
+      "administrador": "true",
+      "_id": "hwDqo4j3LjqY4SxB"
+    }
+  ]
+}
+ 
+01:46:02.969 [main] DEBUG com.intuit.karate - request:
+1 > PUT https://serverest.dev/usuarios/0uxuPY0cbmQhpEz1
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 98
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+{
+  "nome": "Carlos Ribeiro",
+  "email": "test_1ce9f9be@qa.com",
+  "password": "beffb",
+  "administrador": "true"
+}
+
+
+01:46:03.645 [main] DEBUG com.intuit.karate - response time in milliseconds: 673
+1 < 200
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: 194c455477707256e1aa776457b84a51
+1 < date: Fri, 27 Feb 2026 06:46:03 GMT
+1 < server: Google Frontend
+1 < Content-Length: 50
+{
+  "message": "Registro alterado com sucesso"
+}
+
+
+01:46:03.661 [main] INFO  com.intuit.karate - [print] Put Admin 
+01:46:03.705 [main] DEBUG com.intuit.karate - request:
+1 > GET https://serverest.dev/usuarios
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+
+
+01:46:05.108 [main] DEBUG com.intuit.karate - response time in milliseconds: 1395
+1 < 200
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: 20a44930ca2fd99f93cc3644f62a7bb1;o=1
+1 < date: Fri, 27 Feb 2026 06:46:04 GMT
+1 < server: Google Frontend
+1 < Content-Length: 1558
+{
+  "quantidade": 7,
+  "usuarios": [
+    {
+      "nome": "Carlos Ribeiro",
+      "email": "test_1ce9f9be@qa.com",
+      "password": "beffb",
+      "administrador": "true",
+      "_id": "0uxuPY0cbmQhpEz1"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173055028@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "79bMmOpNOKYVoTIk"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user84157@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "Cs7uC85HC0cZ9ZGe"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user20267@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "OhxgsjBZTHXJsf5T"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173058249@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "QcU73vRpedf1XbMi"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user58990@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "apAnERsK8AchjOG3"
+    },
+    {
+      "nome": "Tiago Dias",
+      "email": "test_d4db810d@qa.com",
+      "password": "cbdea",
+      "administrador": "true",
+      "_id": "hwDqo4j3LjqY4SxB"
+    }
+  ]
+}
+
+
+01:46:05.112 [main] INFO  com.intuit.karate - [print] {
+  "quantidade": 7,
+  "usuarios": [
+    {
+      "nome": "Carlos Ribeiro",
+      "email": "test_1ce9f9be@qa.com",
+      "password": "beffb",
+      "administrador": "true",
+      "_id": "0uxuPY0cbmQhpEz1"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173055028@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "79bMmOpNOKYVoTIk"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user84157@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "Cs7uC85HC0cZ9ZGe"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user20267@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "OhxgsjBZTHXJsf5T"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173058249@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "QcU73vRpedf1XbMi"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user58990@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "apAnERsK8AchjOG3"
+    },
+    {
+      "nome": "Tiago Dias",
+      "email": "test_d4db810d@qa.com",
+      "password": "cbdea",
+      "administrador": "true",
+      "_id": "hwDqo4j3LjqY4SxB"
+    }
+  ]
+}
+ 
+01:46:05.123 [main] DEBUG com.intuit.karate - request:
+1 > PUT https://serverest.dev/usuarios/0uxuPY0cbmQhpEz1
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 98
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+{
+  "nome": "Carlos Ribeiro",
+  "email": "test_1ce9f9be@qa.com",
+  "password": "beffb",
+  "administrador": "true"
+}
+
+
+01:46:05.667 [main] DEBUG com.intuit.karate - response time in milliseconds: 541
+1 < 200
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: fc8805df237e66b8b1f7deeb67d7c4dc
+1 < date: Fri, 27 Feb 2026 06:46:05 GMT
+1 < server: Google Frontend
+1 < Content-Length: 50
+{
+  "message": "Registro alterado com sucesso"
+}
+
+
+01:46:05.703 [main] DEBUG com.intuit.karate - request:
+1 > PUT https://serverest.dev/usuarios/d9f3d16b
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 99
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+{
+  "nome": "João Ferreira",
+  "email": "test_d7bcf473@qa.com",
+  "password": "fefee",
+  "administrador": "false"
+}
+
+
+01:46:07.113 [main] DEBUG com.intuit.karate - response time in milliseconds: 1405
+1 < 201
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: 56184af946bf7eba77b465999ac794f2
+1 < date: Fri, 27 Feb 2026 06:46:06 GMT
+1 < server: Google Frontend
+1 < Content-Length: 82
+{
+  "message": "Cadastro realizado com sucesso",
+  "_id": "N0nLV2ZOY65EkYLa"
+}
+
+
+01:46:07.149 [main] DEBUG com.intuit.karate - request:
+1 > GET https://serverest.dev/usuarios
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+
+
+01:46:08.457 [main] DEBUG com.intuit.karate - response time in milliseconds: 1307
+1 < 200
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: 583856eba8e508d956817c623504325f
+1 < date: Fri, 27 Feb 2026 06:46:08 GMT
+1 < server: Google Frontend
+1 < Content-Length: 1771
+{
+  "quantidade": 8,
+  "usuarios": [
+    {
+      "nome": "Carlos Ribeiro",
+      "email": "test_1ce9f9be@qa.com",
+      "password": "beffb",
+      "administrador": "true",
+      "_id": "0uxuPY0cbmQhpEz1"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173055028@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "79bMmOpNOKYVoTIk"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user84157@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "Cs7uC85HC0cZ9ZGe"
+    },
+    {
+      "nome": "João Ferreira",
+      "email": "test_d7bcf473@qa.com",
+      "password": "fefee",
+      "administrador": "false",
+      "_id": "N0nLV2ZOY65EkYLa"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user20267@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "OhxgsjBZTHXJsf5T"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173058249@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "QcU73vRpedf1XbMi"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user58990@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "apAnERsK8AchjOG3"
+    },
+    {
+      "nome": "Tiago Dias",
+      "email": "test_d4db810d@qa.com",
+      "password": "cbdea",
+      "administrador": "true",
+      "_id": "hwDqo4j3LjqY4SxB"
+    }
+  ]
+}
+
+
+01:46:08.465 [main] INFO  com.intuit.karate - [print] {
+  "quantidade": 8,
+  "usuarios": [
+    {
+      "nome": "Carlos Ribeiro",
+      "email": "test_1ce9f9be@qa.com",
+      "password": "beffb",
+      "administrador": "true",
+      "_id": "0uxuPY0cbmQhpEz1"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173055028@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "79bMmOpNOKYVoTIk"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user84157@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "Cs7uC85HC0cZ9ZGe"
+    },
+    {
+      "nome": "João Ferreira",
+      "email": "test_d7bcf473@qa.com",
+      "password": "fefee",
+      "administrador": "false",
+      "_id": "N0nLV2ZOY65EkYLa"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user20267@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "OhxgsjBZTHXJsf5T"
+    },
+    {
+      "nome": "Usuário Criado via PUT",
+      "email": "put_1772173058249@qa.com",
+      "password": "teste123",
+      "administrador": "false",
+      "_id": "QcU73vRpedf1XbMi"
+    },
+    {
+      "nome": "Usuario Login",
+      "email": "user58990@teste.com",
+      "password": "123456",
+      "administrador": "true",
+      "_id": "apAnERsK8AchjOG3"
+    },
+    {
+      "nome": "Tiago Dias",
+      "email": "test_d4db810d@qa.com",
+      "password": "cbdea",
+      "administrador": "true",
+      "_id": "hwDqo4j3LjqY4SxB"
+    }
+  ]
+}
+ 
+01:46:08.476 [main] DEBUG com.intuit.karate - request:
+1 > PUT https://serverest.dev/usuarios/be47e166
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 101
+1 > Host: serverest.dev
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/21.0.6)
+1 > Accept-Encoding: gzip,deflate
+{
+  "nome": "Camila Rodrigues",
+  "email": "test_1ce9f9be@qa.com",
+  "password": "ecebd",
+  "administrador": "false"
+}
+
+
+01:46:09.925 [main] DEBUG com.intuit.karate - response time in milliseconds: 1448
+1 < 400
+1 < access-control-allow-origin: *
+1 < x-dns-prefetch-control: off
+1 < x-frame-options: SAMEORIGIN
+1 < strict-transport-security: max-age=15552000; includeSubDomains
+1 < x-download-options: noopen
+1 < x-content-type-options: nosniff
+1 < x-xss-protection: 1; mode=block
+1 < content-type: application/json; charset=utf-8
+1 < x-cloud-trace-context: ded1e0ff42a676d7d2818fe1ebf718f1
+1 < date: Fri, 27 Feb 2026 06:46:09 GMT
+1 < server: Google Frontend
+1 < Content-Length: 53
+{
+  "message": "Este email já está sendo usado"
+}
+
+
+01:46:10.941 [main] INFO  com.intuit.karate.Suite - <<pass>> feature 5 of 5 (0 remaining) classpath:resources/features/put.feature

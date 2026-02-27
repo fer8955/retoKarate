@@ -3,7 +3,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>example.com</groupId>
-    <artifactId>pruebasKarate</artifactId>
+    <artifactId>retoKarate</artifactId>
     <version>2.1.0</version>
     <packaging>jar</packaging>
 

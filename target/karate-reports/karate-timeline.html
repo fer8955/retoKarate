@@ -1,0 +1,32 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <title>Karate Timeline</title>
+    <style>
+      body, html { font-family: arial, sans-serif; font-size: 11pt; }
+      #visualization { box-sizing: border-box; width: 100%; height: 300px; }
+      .vis-item.failed { background-color: #F2928C; }
+      .page-heading { padding: 0.5em; margin-bottom: 0.5em; background-color: lightcyan; border: 1px solid gray; }
+    </style>
+    <script src="res/vis.min.js"></script>
+    <link href="res/vis.min.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <div class="page-heading">
+      <a href="karate-summary.html">Summary</a>
+    </div>     
+    <div id="visualization"></div>
+    <script>
+var groups = [{"content":"main","id":1}];
+var items = [{"id":1,"group":1,"content":"resources\/features\/delete[1.1:19]","start":1772174730793,"end":1772174733324,"title":"resources\/features\/delete[1.1:19] 01:45:30.793-01:45:33.324 Delete Id Users - Success"},{"id":2,"group":1,"content":"resources\/features\/delete[2.1:30]","start":1772174733362,"end":1772174733992,"title":"resources\/features\/delete[2.1:30] 01:45:33.362-01:45:33.992 Delete Id Users - User Not Allowed"},{"id":3,"group":1,"content":"resources\/features\/get[1:10]","start":1772174736603,"end":1772174737196,"title":"resources\/features\/get[1:10] 01:45:36.603-01:45:37.196 Get Users - Success"},{"id":4,"group":1,"content":"resources\/features\/getId[1.1:18]","start":1772174737514,"end":1772174738823,"title":"resources\/features\/getId[1.1:18] 01:45:37.514-01:45:38.823 Get Id Users - Success"},{"id":5,"group":1,"content":"resources\/features\/getId[2.1:28]","start":1772174738848,"end":1772174740279,"title":"resources\/features\/getId[2.1:28] 01:45:38.848-01:45:40.279 Get Id Users - User Not Found"},{"id":6,"group":1,"content":"resources\/features\/getId[3.1:38]","start":1772174740299,"end":1772174740840,"title":"resources\/features\/getId[3.1:38] 01:45:40.299-01:45:40.840 Get Id Users - Id Invalid"},{"id":7,"group":1,"content":"resources\/features\/getId[3.2:38]","start":1772174740847,"end":1772174742275,"title":"resources\/features\/getId[3.2:38] 01:45:40.847-01:45:42.275 Get Id Users - Id Invalid"},{"id":8,"group":1,"content":"resources\/features\/getId[3.3:38]","start":1772174742280,"end":1772174743728,"title":"resources\/features\/getId[3.3:38] 01:45:42.280-01:45:43.728 Get Id Users - Id Invalid"},{"id":9,"group":1,"content":"resources\/features\/getId[3.4:38]","start":1772174743735,"end":1772174744313,"title":"resources\/features\/getId[3.4:38] 01:45:43.735-01:45:44.313 Get Id Users - Id Invalid"},{"id":10,"group":1,"content":"resources\/features\/post[1:11]","start":1772174745013,"end":1772174746684,"title":"resources\/features\/post[1:11] 01:45:45.013-01:45:46.684 POST Users - Success"},{"id":11,"group":1,"content":"resources\/features\/post[2:30]","start":1772174746688,"end":1772174747802,"title":"resources\/features\/post[2:30] 01:45:46.688-01:45:47.802 POST Users - Error - Email Used"},{"id":12,"group":1,"content":"resources\/features\/post[3.1:49]","start":1772174747812,"end":1772174749271,"title":"resources\/features\/post[3.1:49] 01:45:47.812-01:45:49.271 POST Users - Error - Empty field"},{"id":13,"group":1,"content":"resources\/features\/post[3.2:49]","start":1772174749284,"end":1772174749862,"title":"resources\/features\/post[3.2:49] 01:45:49.284-01:45:49.862 POST Users - Error - Empty field"},{"id":14,"group":1,"content":"resources\/features\/post[3.3:49]","start":1772174749869,"end":1772174750439,"title":"resources\/features\/post[3.3:49] 01:45:49.869-01:45:50.439 POST Users - Error - Empty field"},{"id":15,"group":1,"content":"resources\/features\/post[3.4:49]","start":1772174750447,"end":1772174751880,"title":"resources\/features\/post[3.4:49] 01:45:50.447-01:45:51.880 POST Users - Error - Empty field"},{"id":16,"group":1,"content":"resources\/features\/post[4.1:60]","start":1772174751895,"end":1772174753303,"title":"resources\/features\/post[4.1:60] 01:45:51.895-01:45:53.303 POST Users - Error - Missing field"},{"id":17,"group":1,"content":"resources\/features\/post[4.2:60]","start":1772174753309,"end":1772174753862,"title":"resources\/features\/post[4.2:60] 01:45:53.309-01:45:53.862 POST Users - Error - Missing field"},{"id":18,"group":1,"content":"resources\/features\/post[4.3:60]","start":1772174753869,"end":1772174755290,"title":"resources\/features\/post[4.3:60] 01:45:53.869-01:45:55.290 POST Users - Error - Missing field"},{"id":19,"group":1,"content":"resources\/features\/post[4.4:60]","start":1772174755300,"end":1772174755868,"title":"resources\/features\/post[4.4:60] 01:45:55.300-01:45:55.868 POST Users - Error - Missing field"},{"id":20,"group":1,"content":"resources\/features\/put[1.1:40]","start":1772174757385,"end":1772174759353,"title":"resources\/features\/put[1.1:40] 01:45:57.385-01:45:59.353 Put Users"},{"id":21,"group":1,"content":"resources\/features\/put[1.2:40]","start":1772174759360,"end":1772174762332,"title":"resources\/features\/put[1.2:40] 01:45:59.360-01:46:02.332 Put Users"},{"id":22,"group":1,"content":"resources\/features\/put[1.3:40]","start":1772174762339,"end":1772174763647,"title":"resources\/features\/put[1.3:40] 01:46:02.339-01:46:03.647 Put Users"},{"id":23,"group":1,"content":"resources\/features\/put[1.4:40]","start":1772174763653,"end":1772174765668,"title":"resources\/features\/put[1.4:40] 01:46:03.653-01:46:05.668 Put Users"},{"id":24,"group":1,"content":"resources\/features\/put[2:45]","start":1772174765674,"end":1772174767118,"title":"resources\/features\/put[2:45] 01:46:05.674-01:46:07.118 Put Users - Register Sucess"},{"id":25,"group":1,"content":"resources\/features\/put[3:62]","start":1772174767123,"end":1772174769928,"title":"resources\/features\/put[3:62] 01:46:07.123-01:46:09.928 Put Users - Error Email Used"}];
+</script>
+    <script>
+      var container = document.getElementById('visualization');
+      var timeline = new vis.Timeline(container);
+      timeline.setOptions({groupOrder: 'content'});
+      timeline.setGroups(new vis.DataSet(groups));
+      timeline.setItems(new vis.DataSet(items));
+    </script>
+  </body>
+</html>
